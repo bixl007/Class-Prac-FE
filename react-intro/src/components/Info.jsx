@@ -1,0 +1,11 @@
+import { Component } from "react";
+
+class Info extends Component {
+    render() {
+        return (
+            <h1>This is Info Component</h1>
+        )
+    }
+}
+
+export default Info;
